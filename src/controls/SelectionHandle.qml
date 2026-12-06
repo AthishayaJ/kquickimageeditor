@@ -15,26 +15,26 @@ MouseArea {
         NPositions
     }
     required property Item target
-    property int position: SelectionHandle.TopLeft
+    property int position: SelectionHandle.Position.TopLeft
 
-    readonly property bool leftSide: position === SelectionHandle.TopLeft
-        || position === SelectionHandle.Left
-        || position === SelectionHandle.BottomLeft
-    readonly property bool rightSide: position === SelectionHandle.TopRight
-        || position === SelectionHandle.Right
-        || position === SelectionHandle.BottomRight
-    readonly property bool topSide: position === SelectionHandle.TopLeft
-        || position === SelectionHandle.Top
-        || position === SelectionHandle.TopRight
-    readonly property bool bottomSide: position === SelectionHandle.BottomLeft
-        || position === SelectionHandle.Bottom
-        || position === SelectionHandle.BottomRight
-    readonly property bool horizontalOnly: position === SelectionHandle.Left || position === SelectionHandle.Right
-    readonly property bool verticalOnly: position === SelectionHandle.Top || position === SelectionHandle.Bottom
+    readonly property bool leftSide: position === SelectionHandle.Position.TopLeft
+        || position === SelectionHandle.Position.Left
+        || position === SelectionHandle.Position.BottomLeft
+    readonly property bool rightSide: position === SelectionHandle.Position.TopRight
+        || position === SelectionHandle.Position.Right
+        || position === SelectionHandle.Position.BottomRight
+    readonly property bool topSide: position === SelectionHandle.Position.TopLeft
+        || position === SelectionHandle.Position.Top
+        || position === SelectionHandle.Position.TopRight
+    readonly property bool bottomSide: position === SelectionHandle.Position.BottomLeft
+        || position === SelectionHandle.Position.Bottom
+        || position === SelectionHandle.Position.BottomRight
+    readonly property bool horizontalOnly: position === SelectionHandle.Position.Left || position === SelectionHandle.Position.Right
+    readonly property bool verticalOnly: position === SelectionHandle.Position.Top || position === SelectionHandle.Position.Bottom
     // Like forward slash
-    readonly property bool forwardDiagonal: position === SelectionHandle.TopRight || position === SelectionHandle.BottomLeft
+    readonly property bool forwardDiagonal: position === SelectionHandle.Position.TopRight || position === SelectionHandle.Position.BottomLeft
     // Like backward slash
-    readonly property bool backwardDiagonal: position === SelectionHandle.TopLeft || position === SelectionHandle.BottomRight
+    readonly property bool backwardDiagonal: position === SelectionHandle.Position.TopLeft || position === SelectionHandle.Position.BottomRight
 
     property bool lockX: false
     property bool lockY: false

@@ -193,7 +193,7 @@ Item {
     SelectionHandle {
         id: handleTopLeft
         target: selectionArea
-        position: SelectionHandle.TopLeft
+        position: SelectionHandle.Position.TopLeft
         lockX: _private.pressedHandle && _private.pressedHandle.backwardDiagonal
         lockY: lockX
         drag.maximumX: handleBottomRight.x - implicitWidth / 2
@@ -208,7 +208,7 @@ Item {
         id: handleTop
         visible: !_private.isSquareRatio() && selectionArea.width >= implicitWidth
         target: selectionArea
-        position: SelectionHandle.Top
+        position: SelectionHandle.Position.Top
         lockY: _private.pressedHandle && _private.pressedHandle.verticalOnly
         drag.maximumY: handleBottom.y - implicitHeight / 2
         Binding {
@@ -220,7 +220,7 @@ Item {
     SelectionHandle {
         id: handleTopRight
         target: selectionArea
-        position: SelectionHandle.TopRight
+        position: SelectionHandle.Position.TopRight
         lockX: _private.pressedHandle && _private.pressedHandle.forwardDiagonal
         lockY: lockX
         drag.minimumX: handleBottomLeft.x + implicitWidth / 2
@@ -235,7 +235,7 @@ Item {
         id: handleLeft
         visible: !_private.isSquareRatio() && selectionArea.height >= implicitHeight
         target: selectionArea
-        position: SelectionHandle.Left
+        position: SelectionHandle.Position.Left
         lockX: _private.pressedHandle && _private.pressedHandle.horizontalOnly
         drag.maximumX: handleRight.x - implicitWidth / 2
         Binding {
@@ -248,7 +248,7 @@ Item {
         id: handleRight
         visible: !_private.isSquareRatio() && selectionArea.height >= implicitHeight
         target: selectionArea
-        position: SelectionHandle.Right
+        position: SelectionHandle.Position.Right
         lockX: _private.pressedHandle && _private.pressedHandle.horizontalOnly
         drag.minimumX: handleLeft.x + implicitWidth / 2
         Binding {
@@ -260,7 +260,7 @@ Item {
     SelectionHandle {
         id: handleBottomLeft
         target: selectionArea
-        position: SelectionHandle.BottomLeft
+        position: SelectionHandle.Position.BottomLeft
         lockX: _private.pressedHandle && _private.pressedHandle.forwardDiagonal
         lockY: lockX
         drag.maximumX: handleTopRight.x - implicitWidth / 2
@@ -275,7 +275,7 @@ Item {
         id: handleBottom
         visible: !_private.isSquareRatio() && selectionArea.width >= implicitWidth
         target: selectionArea
-        position: SelectionHandle.Bottom
+        position: SelectionHandle.Position.Bottom
         lockY: _private.pressedHandle && _private.pressedHandle.verticalOnly
         drag.minimumY: handleTop.y + implicitHeight / 2
         Binding {
@@ -287,7 +287,7 @@ Item {
     SelectionHandle {
         id: handleBottomRight
         target: selectionArea
-        position: SelectionHandle.BottomRight
+        position: SelectionHandle.Position.BottomRight
         lockX: _private.pressedHandle && _private.pressedHandle.backwardDiagonal
         lockY: lockX
         drag.minimumX: handleTopLeft.x + implicitWidth / 2
